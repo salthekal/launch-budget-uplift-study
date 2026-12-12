@@ -1,0 +1,40 @@
+{
+  "full_rows": 1397960,
+  "treated_share": 0.85,
+  "full_visit_uplift_points": 1.035,
+  "full_conversion_uplift_points": 0.1153,
+  "sample_rows": 1397960,
+  "test_rows": 419389,
+  "outcome": "visit",
+  "best_model": "T-learner",
+  "models": {
+    "T-learner": {
+      "auuc": 0.8043,
+      "qini": 0.3065,
+      "extra_share_top30": 0.839,
+      "conv_extra_share_top30": 0.639,
+      "best_share_targeted": 0.15,
+      "best_value_vs_all": 15079.3
+    },
+    "X-learner": {
+      "auuc": 0.7862,
+      "qini": 0.2888,
+      "extra_share_top30": 0.798,
+      "conv_extra_share_top30": 0.729,
+      "best_share_targeted": 0.1,
+      "best_value_vs_all": 15064.0
+    },
+    "Uplift forest": {
+      "auuc": 0.7894,
+      "qini": 0.2926,
+      "extra_share_top30": 0.778,
+      "conv_extra_share_top30": 0.712,
+      "best_share_targeted": 0.1,
+      "best_value_vs_all": 14860.3
+    }
+  },
+  "assumptions": {
+    "cost_per_user_eur": 0.05,
+    "value_per_extra_visit_eur": 2.0
+  }
+}
